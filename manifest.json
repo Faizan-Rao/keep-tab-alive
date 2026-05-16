@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Keep Specific Tabs Alive",
+  "version": "1.5.1",
+  "description": "Prevents selected tabs (Colab, Kaggle, etc.) from sleeping during long training runs.",
+  "permissions": ["alarms", "scripting", "tabs", "storage", "webNavigation"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Toggle Keep-Alive for this tab"
+  },
+  "options_page": "options.html"
+}
